@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
 output/
-encounters.csv
-physician_shifts.csv
-reference/
+reference/*
+!reference/census_los_reference_values.csv
 .DS_Store

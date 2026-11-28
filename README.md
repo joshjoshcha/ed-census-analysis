@@ -15,11 +15,17 @@ This work used AI assistance for analysis, coding, and presentation. The code's 
 
 ## Running the analysis
 
-The original exercise data and reference values are not included in this repository. They are required to reproduce the results. Place `encounters.csv`, `physician_shifts.csv`, and `reference/census_los_reference_values.csv` in the project folder, then run:
+The analysis uses three included CSV files:
+
+- [`encounters.csv`](encounters.csv) contains encounter timestamps, triage severity, and physician and shift identifiers.
+- [`physician_shifts.csv`](physician_shifts.csv) contains physician identifiers and shift start and end times.
+- [`reference/census_los_reference_values.csv`](reference/census_los_reference_values.csv) contains the aggregate benchmark for validating the census and length-of-stay calculation.
+
+From the repository root, run:
 
 ```bash
 python3 -m pip install -r requirements.txt
 bash analysis/run.sh
 ```
 
-The scripts write results and figures to `output/`. Without the original input files, the analysis cannot be rerun.
+The scripts write results and figures to `output/`.
